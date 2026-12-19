@@ -217,6 +217,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [file-deletion](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/file-deletion) - Secure file deletion and data sanitization methods.
 - [metadata-extraction](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/metadata-extraction) - Extract and analyze file metadata for forensic purposes.
 - [threat-hunting-with-sigma-rules](https://github.com/jthack/threat-hunting-with-sigma-rules-skill) - Use Sigma detection rules to hunt for threats and analyze security events.
+- [veritas](https://github.com/Sampaio12/veritas) - Pre-action claim-verification protocol for AI agents: isolates each claim, traces it to the primary source, grades confidence (VERIFIED / PARTIAL / UNVERIFIED / REFUTED), and rewrites the claim at the level the evidence supports before it can drive an action. *By [@Sampaio12](https://github.com/Sampaio12)*
 
 ### Assistive Technology
 
